@@ -15,7 +15,8 @@ The batch editor for eclipse has following features
 ## Known issues
 
 ### Keywords in echo lines are highlighted
-This behaviour is known. But its very difficult to handle syntax highlighting correctly for batch files. 
-I wrote no special parser I have no intention to do this in future. 
 
-So you just have to **swallow the bitter pill** - sorry....
+![Keyword problem screenshot](https://user-images.githubusercontent.com/11644753/33216604-c6c2eff6-d134-11e7-9614-7d6ebc31e9a2.png)
+
+This behaviour is known (see https://github.com/de-jcup/eclipse-batch-editor/issues/7 for details) but will not be fixed.
+So users must **swallow the bitter pill** - sorry....
