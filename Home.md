@@ -1,6 +1,9 @@
 # Welcome to the eclipse-batch-editor wiki!
 ![Logo](https://github.com/de-jcup/eclipse-batch-editor/blob/master/batcheditor-plugin/html/images/batch-editor-logo.png?raw=true)
 
+## Installation
+https://marketplace.eclipse.org/content/batch-editor
+
 [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=3786618 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
 
 ## Features
