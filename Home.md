@@ -23,5 +23,5 @@ The batch editor for eclipse has following features
 
 ![Keyword problem screenshot](https://user-images.githubusercontent.com/11644753/33216604-c6c2eff6-d134-11e7-9614-7d6ebc31e9a2.png)
 
-This behaviour is known (see https://github.com/de-jcup/eclipse-batch-editor/issues/7 for details) but will not be fixed.
-So users must **swallow the bitter pill** - sorry....
+This behaviour is known (see https://github.com/de-jcup/eclipse-batch-editor/issues/7 for details) but is currently developed / improved.
+So users must currently **swallow the bitter pill** - sorry....
