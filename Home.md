@@ -13,7 +13,6 @@ The batch editor for eclipse has following features
 - Outline + Quickoutline containing labels of current script
 - Found labels are hyperlinked inside 
 - URL links can be clicked too
-- Customizable colors, additional defaults for dark theme
 - Small footprint
 
 ## Screenshots
