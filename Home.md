@@ -8,6 +8,8 @@ https://marketplace.eclipse.org/content/batch-editor
 
 ## Features
 The batch editor for eclipse has following features
+- Syntax highlighting
+- Customizable colors + predefined defaults for dark theme
 - Outline + Quickoutline containing labels of current script
 - Found labels are hyperlinked inside 
 - URL links can be clicked too
