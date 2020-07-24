@@ -1,2 +1,0 @@
-# I use dark theme but editor has still white theme colors
-Just go to `Window->Preferences->Batch Editor->Syntax highlighting` and click button `Restore Defaults for Dark Theme`. After this please press button `Apply` or `Apply and close`

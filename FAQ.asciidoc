@@ -1,0 +1,20 @@
+:toc:
+
+== I use dark theme but editor has still white theme colors
+Just go to `Window->Preferences->Batch Editor->Syntax highlighting` and click button `Restore Defaults for Dark Theme`. After this please press button `Apply` or `Apply and close`
+
+== My .bat files are not opened with Batch-Editor
+This can have multiple reasons:
+1. Another plugin has defined itself as default editor for "*.bat" files
+2. You have opened a file explicit with another editor (eclipse remembers this for the specific files)
+3. Your installation of Batch-Editor plugin did fail.
+
+=== How to associate Batch-Editor for *.bat files as default Editor?
+Open `Window-->Preferences` and search for `file` as shown in next picture. Then set default editor to "Batch-Editor"
+
+image::https://user-images.githubusercontent.com/11644753/88439797-82f14200-ce0c-11ea-9c25-2857d9353875.png[]
+
+=== How to check Batch-Editor has been installed? 
+Open `Help->About` and press `Installation details` button + search for `batch`
+
+image::https://user-images.githubusercontent.com/11644753/88439926-d2d00900-ce0c-11ea-9668-6d1f5c5806ea.png[]
